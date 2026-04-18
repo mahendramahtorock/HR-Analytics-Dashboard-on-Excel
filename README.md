@@ -50,7 +50,7 @@ The objective of this project is to support HR decision-making by presenting key
 
 ## Dashboard Preview
 
-![Dashboard]([your-image-file-name.png](https://github.com/mahendramahtorock/HR-Analytics-Dashboard-on-Excel/blob/main/hr_dashboard_high_quality.png))
+![Dashboard](https://github.com/mahendramahtorock/HR-Analytics-Dashboard-on-Excel/blob/2c67d58e713ffd5c52799e1f118bbd1f6ad32312/hr_dashboard_high_quality.png)
 
 
 
