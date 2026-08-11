@@ -65,4 +65,4 @@ The objective of this project is to support HR decision-making by presenting key
 ## Author
 
 **Mahendra Kumar Mahto**
-Aspiring Data Analyst with interest in Excel, SQL, and data visualization
+Data/BUsiness Analyst with interest in Excel, SQL, and data visualization
